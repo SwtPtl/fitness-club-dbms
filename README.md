@@ -6,6 +6,8 @@
 ## Project Overview
 This project is a comprehensive **Health and Fitness Club Management System** designed to manage the daily operations of a modern fitness center. It facilitates interactions between three key user roles: **Members**, **Trainers**, and **Administrators**.
 
+Video Demo: [Demo](https://youtu.be/eotEZS9pAkE)
+
 The system is built using **Python** and **SQLAlchemy (ORM)**, backed by a **PostgreSQL** database. It demonstrates advanced database concepts including 3NF normalization , complex relationships, inheritance mapping, and SQL views/triggers.
 
 ## Features
